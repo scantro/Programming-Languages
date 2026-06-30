@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Programming Languages: Compiled vs Interpreted</title>
+    <link href="css/styles.css?v=2" rel="stylesheet">
+</head>
+
+<body>
+
+    <header>
+        <h1>Programming Languages</h1>
+        <p>A beginner friendly guide of how we give instructions to computers.</p>
+    </header>
+
+    <nav>
+        <a href="index.html">Overview</a>
+        <a href="paradigms.html">Paradigms</a>
+        <a href="compiled-interpreted.html" class="active">Compiled vs. Interpreted</a>
+        <a href="history.html">History</a>
+    </nav>
+
+    <main>
+        <h2>Compiled vs. Interpreted</h2>
+        <p>
+            Before a computer can run your code, the code has to be translated into
+            something the machine understands. Languages mostly do this in one of two ways.
+        </p>
+
+        <figure>
+            <img src="img/compilation.png" alt="Diagram of the compilation process turning source code into an executable program">
+            <figcaption>A compiler translates source code ahead of time into a runnable program.</figcaption>
+        </figure>
+
+        <div class="two-col">
+            <article class="card">
+                <h3>Compiled Languages</h3>
+                <p>
+                    The whole program is translated into machine code <strong>before</strong>
+                    it runs. The result is a fast, standalone program, and many mistakes are
+                    caught during translation.
+                </p>
+                <ul>
+                    <li>Usually faster to run</li>
+                    <li>Errors caught before running</li>
+                    <li>Examples: <code>C</code>, <code>C++</code>, <code>Rust</code></li>
+                </ul>
+            </article>
+
+            <article class="card">
+                <h3>Interpreted Languages</h3>
+                <p>
+                    The code is translated and run <strong>line by line</strong> while the
+                    program is going. This is flexible and easy to test, but usually a little
+                    slower.
+                </p>
+                <ul>
+                    <li>Easy to test and change</li>
+                    <li>Runs on many systems without rebuilding</li>
+                    <li>Examples: <code>Python</code>, <code>JavaScript</code>, <code>Ruby</code></li>
+                </ul>
+            </article>
+        </div>
+
+        <section>
+            <h3>A Middle Ground</h3>
+            <p>
+                Some languages mix both ideas. Java and C#, for example, first compile to a
+                portable &ldquo;bytecode&rdquo; that a virtual machine then runs, giving a
+                balance of speed and portability.
+            </p>
+        </section>
+    </main>
+
+    <footer>
+        <p><strong>Sources:</strong>
+            <a href="https://en.wikipedia.org/wiki/Compiled_language">Wikipedia: Compiled language</a> |
+            <a href="https://en.wikipedia.org/wiki/Interpreter_(computing)">Wikipedia: Interpreter</a>
+        </p>
+        <p>CST 336 Internet Programming, Homework 1. For academic use only.</p>
+    </footer>
+
+</body>
+
+</html>
